@@ -2,9 +2,9 @@
 name = "mini-vllm"
 version = "0.1.0"
 description = "A mini vLLM-style inference engine, built one lesson at a time."
-requires-python = ">=3.11,<3.12"
+requires-python = ">=3.12,<3.13"     # the GPU box runs Ubuntu 24.04's Python 3.12
 dependencies = [
-    "torch==2.*",
+    "torch==2.14.1",                 # newest build for CUDA 13.0, which matches the box's driver (580)
     "transformers>=4.51",       # Qwen3 support landed in 4.51
     "safetensors",
     "huggingface-hub",
@@ -16,13 +16,12 @@ dependencies = [
 ]
 
 # --- Where torch comes from ---------------------------------------------------
-# This laptop has no NVIDIA GPU, so we pull the small CPU-only torch wheels.
-# On the GPU box later: change the index URL below to e.g.
-#   https://download.pytorch.org/whl/cu124
+# GPU box: Tesla T4 (sm_75), NVIDIA driver 580 = CUDA 13.0, so we use the cu130 wheels.
+# A different machine: pick the index matching `nvidia-smi`'s "CUDA Version",
 # then run `uv lock --upgrade-package torch && uv sync`.
 [[tool.uv.index]]
 name = "pytorch"
-url = "https://download.pytorch.org/whl/cpu"
+url = "https://download.pytorch.org/whl/cu130"
 explicit = true
 
 [tool.uv.sources]

@@ -19,7 +19,7 @@ INK, INK_2, GRID, AXIS = "#191919", "#666666", "#e7e7e7", "#c2c2c2"
 def apply_style() -> None:
     plt.rcParams.update({
         "figure.facecolor": "white", "axes.facecolor": "white", "savefig.facecolor": "white",
-        "font.family": ["Segoe UI", "DejaVu Sans", "sans-serif"], "font.size": 10,
+        "font.family": "DejaVu Sans", "font.size": 10,   # ships with matplotlib: identical on every OS
         "text.color": INK, "axes.labelcolor": INK_2, "axes.titlecolor": INK,
         "axes.titlesize": 12, "axes.titleweight": "bold", "axes.titlelocation": "left",
         "axes.edgecolor": AXIS, "axes.spines.top": False, "axes.spines.right": False,

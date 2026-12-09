@@ -5,8 +5,30 @@ Reference architecture: [nano-vllm](https://github.com/GeeeekExplorer/nano-vllm)
 
 ## Status
 
-Scaffold only: `common/` (device/timing, model loading, sampling, workloads, plotting) and
-`observability/` (JSONL `MetricsCollector` + system snapshots). Lessons start on the GPU box.
+Hardware: **Tesla T4** (15 GB, compute capability 7.5, fp16; no flash-attn 2 support) on a 2-core Xeon host,
+torch 2.14.1+cu130, Triton 3.8. Model: Qwen3-0.6B.
+
+## Layout
+
+Each lesson is a self-contained folder you can re-run and re-validate at any time:
+
+```
+lessons/NN_name/
+  README.md        concept, diagrams, walkthrough, results with numbers, drawbacks -> next lesson
+  *.py             the code for this lesson (a frozen snapshot: later lessons never edit it)
+  test_*.py        sanity tests (e.g. output == HF generate)
+  run.sh           tests + benchmark;  --quick for a smoke test
+  results/         raw JSONL metrics, summaries, report JSON, plots (committed, so re-runs can be diffed)
+common/            model loading, sampling, workloads, plotting (kept backward compatible)
+observability/     MetricsCollector (JSONL) + system stats; live dashboard from Lesson 2
+engine/            the evolving engine: current best version of everything
+scripts/           test_all.sh (re-validate every lesson), sync_gpu.ps1 (laptop <-> GPU box)
+```
+
+```bash
+bash lessons/01_single_request/run.sh   # run one lesson
+bash scripts/test_all.sh                # re-validate all lessons' tests
+```
 
 ## Setup
 
@@ -14,9 +36,8 @@ Scaffold only: `common/` (device/timing, model loading, sampling, workloads, plo
 uv sync        # creates .venv from uv.lock (exact pinned versions)
 ```
 
-`pyproject.toml` currently points torch at the **CPU** wheel index (it was scaffolded on a
-CPU-only laptop). On a CUDA machine, change the `[[tool.uv.index]]` URL to match the driver's CUDA
-version (e.g. `https://download.pytorch.org/whl/cu128`), then:
+`pyproject.toml` points torch at the **cu130** wheel index (NVIDIA driver 580). On a different machine, change the
+`[[tool.uv.index]]` URL to match `nvidia-smi`'s CUDA version, then:
 
 ```bash
 uv lock --upgrade-package torch && uv sync
@@ -33,7 +54,7 @@ Intel laptop CPU, 4 torch threads, Qwen3-0.6B fp32, one full forward pass with n
 
 ## Roadmap
 
-- [ ] 01 Single request generation (no cache)
+- [x] [01 Single request generation (no cache)](lessons/01_single_request/README.md): each token re-processes the whole sequence; 35 → 202 ms/token over 2,000 tokens, 1,005x redundant work
 - [ ] 02 Prefill vs decode
 - [ ] 03 KV cache
 - [ ] 04 Wasted KV cache

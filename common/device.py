@@ -27,7 +27,10 @@ def default_dtype(device: torch.device) -> torch.dtype:
     # CPUs: most laptop CPUs have no native bf16 matmul, so bf16 is often *slower* than
     # fp32 there (it gets converted under the hood). 0.6B params * 4 bytes = 2.4 GB, fits fine.
     if device.type == "cuda":
-        return torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16
+        # Native bf16 needs compute capability >= 8.0 (Ampere+). Our T4 is 7.5 (Turing): its tensor
+        # cores do fp16 only. (torch.cuda.is_bf16_supported() can say True via slow emulation.)
+        major, _ = torch.cuda.get_device_capability(device)
+        return torch.bfloat16 if major >= 8 else torch.float16
     return torch.float32
 
 
@@ -51,7 +54,8 @@ def hardware_summary(device: torch.device) -> dict:
     }
     if device.type == "cuda":
         p = torch.cuda.get_device_properties(device)
-        info.update(gpu=p.name, gpu_mem_gb=round(p.total_memory / 1e9, 1), cuda=torch.version.cuda)
+        info.update(gpu=p.name, gpu_mem_gb=round(p.total_memory / 1e9, 1), cuda=torch.version.cuda,
+                    compute_capability=f"{p.major}.{p.minor}", gpu_sm_count=p.multi_processor_count)
     try:
         import transformers
         info["transformers"] = transformers.__version__
