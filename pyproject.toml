@@ -1,0 +1,29 @@
+[project]
+name = "mini-vllm"
+version = "0.1.0"
+description = "A mini vLLM-style inference engine, built one lesson at a time."
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "torch==2.*",
+    "transformers>=4.51",       # Qwen3 support landed in 4.51
+    "safetensors",
+    "huggingface-hub",
+    "numpy",
+    "matplotlib",
+    "psutil",                   # CPU/RAM stats (CPU fallback for observability)
+    "nvidia-ml-py",             # pynvml: GPU stats when a NVIDIA GPU exists; we degrade gracefully without one
+    "pytest",
+]
+
+# --- Where torch comes from ---------------------------------------------------
+# This laptop has no NVIDIA GPU, so we pull the small CPU-only torch wheels.
+# On the GPU box later: change the index URL below to e.g.
+#   https://download.pytorch.org/whl/cu124
+# then run `uv lock --upgrade-package torch && uv sync`.
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch" }
