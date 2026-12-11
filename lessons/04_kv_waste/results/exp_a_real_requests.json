@@ -1,0 +1,312 @@
+{
+  "summary": {
+    "max_new_tokens": 768,
+    "kb_per_slot": 112.0,
+    "total_reserved_mb": 2593.390625,
+    "total_used_mb": 796.140625,
+    "internal_waste_percent": 69.30116823415293,
+    "requests_hit_limit": 1
+  },
+  "requests": [
+    {
+      "question": "What is the capital of France?",
+      "prompt_len": 19,
+      "generated": 10,
+      "hit_limit": false,
+      "reserved_slots": 787,
+      "used_slots": 29,
+      "ttft_s": 0.27554538599997613,
+      "decode_s_per_token": 0.03939416155561856
+    },
+    {
+      "question": "Say hello in Spanish.",
+      "prompt_len": 17,
+      "generated": 9,
+      "hit_limit": false,
+      "reserved_slots": 785,
+      "used_slots": 26,
+      "ttft_s": 0.031856045000495214,
+      "decode_s_per_token": 0.03056251087491546
+    },
+    {
+      "question": "What is 17 times 23?",
+      "prompt_len": 22,
+      "generated": 47,
+      "hit_limit": false,
+      "reserved_slots": 790,
+      "used_slots": 69,
+      "ttft_s": 0.031864929999755987,
+      "decode_s_per_token": 0.03056575852180844
+    },
+    {
+      "question": "Name three primary colors.",
+      "prompt_len": 17,
+      "generated": 14,
+      "hit_limit": false,
+      "reserved_slots": 785,
+      "used_slots": 31,
+      "ttft_s": 0.03147583800000575,
+      "decode_s_per_token": 0.030747122538531794
+    },
+    {
+      "question": "In one sentence, what is a GPU?",
+      "prompt_len": 21,
+      "generated": 15,
+      "hit_limit": false,
+      "reserved_slots": 789,
+      "used_slots": 36,
+      "ttft_s": 0.03206132500054082,
+      "decode_s_per_token": 0.030698669499932812
+    },
+    {
+      "question": "Is a tomato a fruit or a vegetable? Answer briefly.",
+      "prompt_len": 24,
+      "generated": 10,
+      "hit_limit": false,
+      "reserved_slots": 792,
+      "used_slots": 34,
+      "ttft_s": 0.03176216600058979,
+      "decode_s_per_token": 0.030638363000232656
+    },
+    {
+      "question": "Give me a synonym for 'happy'.",
+      "prompt_len": 20,
+      "generated": 52,
+      "hit_limit": false,
+      "reserved_slots": 788,
+      "used_slots": 72,
+      "ttft_s": 0.03196656399995845,
+      "decode_s_per_token": 0.03077131113728041
+    },
+    {
+      "question": "What year did the first person walk on the moon?",
+      "prompt_len": 23,
+      "generated": 38,
+      "hit_limit": false,
+      "reserved_slots": 791,
+      "used_slots": 61,
+      "ttft_s": 0.03215212800023437,
+      "decode_s_per_token": 0.030589767054078874
+    },
+    {
+      "question": "Translate 'good morning' into French and German.",
+      "prompt_len": 22,
+      "generated": 16,
+      "hit_limit": false,
+      "reserved_slots": 790,
+      "used_slots": 38,
+      "ttft_s": 0.03138866500012227,
+      "decode_s_per_token": 0.030755279400060922
+    },
+    {
+      "question": "What does HTTP stand for?",
+      "prompt_len": 18,
+      "generated": 25,
+      "hit_limit": false,
+      "reserved_slots": 786,
+      "used_slots": 43,
+      "ttft_s": 0.031866969000475365,
+      "decode_s_per_token": 0.030820688624999093
+    },
+    {
+      "question": "List five fruits that are red.",
+      "prompt_len": 19,
+      "generated": 42,
+      "hit_limit": false,
+      "reserved_slots": 787,
+      "used_slots": 61,
+      "ttft_s": 0.03151609900032781,
+      "decode_s_per_token": 0.03131152573170278
+    },
+    {
+      "question": "Write a haiku about coffee.",
+      "prompt_len": 19,
+      "generated": 17,
+      "hit_limit": false,
+      "reserved_slots": 787,
+      "used_slots": 36,
+      "ttft_s": 0.03202311099994404,
+      "decode_s_per_token": 0.030935948875082886
+    },
+    {
+      "question": "Explain what a hash table is in two sentences.",
+      "prompt_len": 23,
+      "generated": 31,
+      "hit_limit": false,
+      "reserved_slots": 791,
+      "used_slots": 54,
+      "ttft_s": 0.0318883130003087,
+      "decode_s_per_token": 0.030775192066691184
+    },
+    {
+      "question": "Give three tips for better sleep.",
+      "prompt_len": 19,
+      "generated": 142,
+      "hit_limit": false,
+      "reserved_slots": 787,
+      "used_slots": 161,
+      "ttft_s": 0.031317134000346414,
+      "decode_s_per_token": 0.030885443304949613
+    },
+    {
+      "question": "What is the difference between a list and a tuple in Python?",
+      "prompt_len": 25,
+      "generated": 507,
+      "hit_limit": false,
+      "reserved_slots": 793,
+      "used_slots": 532,
+      "ttft_s": 0.032047280999904615,
+      "decode_s_per_token": 0.03092527021344039
+    },
+    {
+      "question": "Write a Python function that reverses a string.",
+      "prompt_len": 22,
+      "generated": 67,
+      "hit_limit": false,
+      "reserved_slots": 790,
+      "used_slots": 89,
+      "ttft_s": 0.031518720999883953,
+      "decode_s_per_token": 0.030857912999966753
+    },
+    {
+      "question": "Summarize the plot of Romeo and Juliet in a short paragraph.",
+      "prompt_len": 26,
+      "generated": 96,
+      "hit_limit": false,
+      "reserved_slots": 794,
+      "used_slots": 122,
+      "ttft_s": 0.03207088599992858,
+      "decode_s_per_token": 0.03096324696835884
+    },
+    {
+      "question": "Explain how a refrigerator keeps food cold.",
+      "prompt_len": 21,
+      "generated": 209,
+      "hit_limit": false,
+      "reserved_slots": 789,
+      "used_slots": 230,
+      "ttft_s": 0.03172866799923213,
+      "decode_s_per_token": 0.030729359350966837
+    },
+    {
+      "question": "What are the pros and cons of remote work?",
+      "prompt_len": 22,
+      "generated": 479,
+      "hit_limit": false,
+      "reserved_slots": 790,
+      "used_slots": 501,
+      "ttft_s": 0.03128436600036366,
+      "decode_s_per_token": 0.03128626551047262
+    },
+    {
+      "question": "Describe the water cycle.",
+      "prompt_len": 17,
+      "generated": 284,
+      "hit_limit": false,
+      "reserved_slots": 785,
+      "used_slots": 301,
+      "ttft_s": 0.03125490099955641,
+      "decode_s_per_token": 0.03073732165724358
+    },
+    {
+      "question": "Write a short story (about 150 words) about a lost umbrella.",
+      "prompt_len": 29,
+      "generated": 81,
+      "hit_limit": false,
+      "reserved_slots": 797,
+      "used_slots": 110,
+      "ttft_s": 0.03200617200036504,
+      "decode_s_per_token": 0.03154653917491714
+    },
+    {
+      "question": "Explain how public-key cryptography works, with an example.",
+      "prompt_len": 24,
+      "generated": 471,
+      "hit_limit": false,
+      "reserved_slots": 792,
+      "used_slots": 495,
+      "ttft_s": 0.031844529999943916,
+      "decode_s_per_token": 0.03082678828722953
+    },
+    {
+      "question": "Write a SQL query that finds the top 5 customers by total order value, and explain it.",
+      "prompt_len": 32,
+      "generated": 282,
+      "hit_limit": false,
+      "reserved_slots": 800,
+      "used_slots": 314,
+      "ttft_s": 0.031667328999901656,
+      "decode_s_per_token": 0.030898603064055726
+    },
+    {
+      "question": "Compare TCP and UDP in a table.",
+      "prompt_len": 20,
+      "generated": 363,
+      "hit_limit": false,
+      "reserved_slots": 788,
+      "used_slots": 383,
+      "ttft_s": 0.0314164149995122,
+      "decode_s_per_token": 0.03072072140333384
+    },
+    {
+      "question": "Explain gradient descent to a high-school student.",
+      "prompt_len": 22,
+      "generated": 355,
+      "hit_limit": false,
+      "reserved_slots": 790,
+      "used_slots": 377,
+      "ttft_s": 0.03169148200049676,
+      "decode_s_per_token": 0.030773343460461577
+    },
+    {
+      "question": "Write a cover letter for a junior data analyst position.",
+      "prompt_len": 23,
+      "generated": 313,
+      "hit_limit": false,
+      "reserved_slots": 791,
+      "used_slots": 336,
+      "ttft_s": 0.032673289000740624,
+      "decode_s_per_token": 0.03065687044231825
+    },
+    {
+      "question": "Explain the causes of World War I in detail.",
+      "prompt_len": 23,
+      "generated": 738,
+      "hit_limit": false,
+      "reserved_slots": 791,
+      "used_slots": 761,
+      "ttft_s": 0.03146542800004681,
+      "decode_s_per_token": 0.03089742065263658
+    },
+    {
+      "question": "Write a detailed guide to planning a one-week trip to Japan.",
+      "prompt_len": 25,
+      "generated": 768,
+      "hit_limit": true,
+      "reserved_slots": 793,
+      "used_slots": 793,
+      "ttft_s": 0.0315570660004596,
+      "decode_s_per_token": 0.030796078040405826
+    },
+    {
+      "question": "Explain how a transformer neural network works, step by step.",
+      "prompt_len": 25,
+      "generated": 673,
+      "hit_limit": false,
+      "reserved_slots": 793,
+      "used_slots": 698,
+      "ttft_s": 0.03122981999968033,
+      "decode_s_per_token": 0.030839802165161245
+    },
+    {
+      "question": "Write a Python class for a bank account with deposit, withdraw and balance methods, plus unit tests.",
+      "prompt_len": 32,
+      "generated": 454,
+      "hit_limit": false,
+      "reserved_slots": 800,
+      "used_slots": 486,
+      "ttft_s": 0.031717077000394056,
+      "decode_s_per_token": 0.031039103011019687
+    }
+  ]
+}

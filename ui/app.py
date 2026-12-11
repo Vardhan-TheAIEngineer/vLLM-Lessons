@@ -121,6 +121,19 @@ with tab_play:
         metrics.on_finish(0)
         metrics.close()
         chart_box.plotly_chart(latency_chart(steps), width="stretch", key="final")
+
+        # Lesson 4: the KV cache reserved prompt + max_new_tokens slots up front. How much was used?
+        if use_kv_cache:
+            c = engine.model.config
+            kb_per_slot = 2 * c.num_hidden_layers * c.num_key_value_heads * c.head_dim * 2 / 1024
+            reserved, used = len(prompt_ids) + max_new, len(prompt_ids) + len(new_ids)
+            k1, k2, k3 = st.columns(3)
+            k1.metric("KV cache reserved", f"{reserved * kb_per_slot / 1024:.1f} MB", f"{reserved} slots",
+                      delta_color="off")
+            k2.metric("KV cache actually used", f"{used * kb_per_slot / 1024:.1f} MB", f"{used} slots",
+                      delta_color="off")
+            k3.metric("Wasted (reserved, never used)", f"{100 * (1 - used / reserved):.0f}%")
+
         st.caption(f"Prompt: {len(prompt_ids)} tokens. Generated: {len(new_ids)} tokens. "
                    f"Saved to ui/runs/{run_name}.jsonl")
 
