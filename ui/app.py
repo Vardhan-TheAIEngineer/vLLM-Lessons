@@ -81,6 +81,7 @@ with tab_play:
                             height=120)
     max_new = right.slider("Max new tokens", 1, 512, 64)
     temperature = right.slider("Temperature (0 = greedy)", 0.0, 1.5, 0.0, 0.1)
+    use_kv_cache = right.toggle("Use KV cache (Lesson 3)", value=True)
     go_button = right.button("Generate", type="primary")
 
     if go_button:
@@ -94,12 +95,13 @@ with tab_play:
         chart_box = st.empty()
 
         run_name = f"ui_{len(list(UI_RUNS.glob('*.jsonl'))) + 1:03d}" if UI_RUNS.exists() else "ui_001"
-        metrics = MetricsCollector(run_name, UI_RUNS, meta={"prompt": prompt, "engine": engine.name})
+        metrics = MetricsCollector(run_name, UI_RUNS, meta={"prompt": prompt, "engine": engine.name,
+                                                            "kv_cache": use_kv_cache})
         metrics.on_arrival(0, len(prompt_ids))
         metrics.on_scheduled(0)
 
         steps, new_ids = [], []
-        for i, event in enumerate(engine.stream(prompt_ids, params)):
+        for i, event in enumerate(engine.stream(prompt_ids, params, use_kv_cache=use_kv_cache)):
             metrics.on_step(event["phase"], event["latency_s"], batch_size=1, num_tokens=event["tokens_in"])
             metrics.on_token(0)
             steps.append(event)
