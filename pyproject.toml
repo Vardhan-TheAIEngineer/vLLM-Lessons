@@ -13,7 +13,18 @@ dependencies = [
     "psutil",                   # CPU/RAM stats (CPU fallback for observability)
     "nvidia-ml-py",             # pynvml: GPU stats when a NVIDIA GPU exists; we degrade gracefully without one
     "pytest",
+    "streamlit",                # the UI: type prompts, watch metrics (ui/app.py)
+    "plotly",
 ]
+
+# Makes `import common`, `import observability`, `import engine` work from any folder
+# (uv installs this project into .venv in editable mode, so edits apply immediately).
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["common", "observability", "engine"]
 
 # --- Where torch comes from ---------------------------------------------------
 # GPU box: Tesla T4 (sm_75), NVIDIA driver 580 = CUDA 13.0, so we use the cu130 wheels.

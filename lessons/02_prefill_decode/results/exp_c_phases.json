@@ -1,0 +1,30 @@
+[
+  {
+    "prompt_len": 16,
+    "ttft_ms": 36.697888999924544,
+    "itl_p50_ms": 36.21253999995133,
+    "prefill_tokens_per_s": 435.99238092504174,
+    "decode_tokens_per_s": 27.614743401079956
+  },
+  {
+    "prompt_len": 256,
+    "ttft_ms": 41.83920100012983,
+    "itl_p50_ms": 38.00907400000142,
+    "prefill_tokens_per_s": 6118.663690523287,
+    "decode_tokens_per_s": 26.309507040344172
+  },
+  {
+    "prompt_len": 1024,
+    "ttft_ms": 87.3206129999744,
+    "itl_p50_ms": 100.95345800004907,
+    "prefill_tokens_per_s": 11726.898893853393,
+    "decode_tokens_per_s": 9.905554696298902
+  },
+  {
+    "prompt_len": 2048,
+    "ttft_ms": 203.29844399998365,
+    "itl_p50_ms": 216.34763099996235,
+    "prefill_tokens_per_s": 10073.859689748362,
+    "decode_tokens_per_s": 4.622190663137763
+  }
+]

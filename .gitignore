@@ -6,3 +6,4 @@ scratch_*.py
 # large/binary results we don't want in git (plots and JSON summaries ARE committed)
 *.pt
 *.safetensors
+ui/runs/

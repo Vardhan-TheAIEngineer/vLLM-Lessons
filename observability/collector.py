@@ -53,7 +53,9 @@ class MetricsCollector:
         self.out_dir = Path(out_dir)
         self.out_dir.mkdir(parents=True, exist_ok=True)
         self.path = self.out_dir / f"{run_name}.jsonl"
-        self._f = open(self.path, "w", encoding="utf-8")
+        # buffering=1 means "write every line to disk immediately", so the Streamlit app
+        # can read the file while a run is still going.
+        self._f = open(self.path, "w", encoding="utf-8", buffering=1)
         self.t0 = time.perf_counter()  # all timestamps are seconds relative to this
         self.requests: dict[int, RequestTrace] = {}
         self.steps: list[dict] = []

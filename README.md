@@ -28,6 +28,8 @@ scripts/           test_all.sh (re-validate every lesson), sync_gpu.ps1 (laptop 
 ```bash
 bash lessons/01_single_request/run.sh   # run one lesson
 bash scripts/test_all.sh                # re-validate all lessons' tests
+uv run streamlit run ui/app.py          # playground: type prompts, see live metrics, browse saved runs
+                                        # view from laptop: ssh -L 8501:localhost:8501 kk_user@<gpu-ip> -> http://localhost:8501
 ```
 
 ## Setup
@@ -55,7 +57,7 @@ Intel laptop CPU, 4 torch threads, Qwen3-0.6B fp32, one full forward pass with n
 ## Roadmap
 
 - [x] [01 Single request generation (no cache)](lessons/01_single_request/README.md): each token re-processes the whole sequence; 35 → 202 ms/token over 2,000 tokens, 1,005x redundant work
-- [ ] 02 Prefill vs decode
+- [x] [02 Prefill vs decode](lessons/02_prefill_decode/README.md): prefill runs at ~10k tok/s (compute-bound), decode at 4.6 tok/s; a 1-token pass is memory/overhead-bound (GPU idle 65%)
 - [ ] 03 KV cache
 - [ ] 04 Wasted KV cache
 - [ ] 05 PagedAttention idea

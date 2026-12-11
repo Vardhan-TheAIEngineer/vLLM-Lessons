@@ -1,0 +1,4 @@
+# Keep LF line endings in the repo and on checkout: run.sh files must work on the Linux GPU box.
+* text=auto eol=lf
+*.png binary
+*.ps1 text eol=crlf

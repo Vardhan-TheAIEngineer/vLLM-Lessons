@@ -1,0 +1,133 @@
+{"type": "meta", "run": "exp_c_prompt16"}
+{"type": "arrival", "req": 0, "t": 3.3483999914096785e-05, "prompt_tokens": 16}
+{"type": "scheduled", "req": 0, "t": 6.378299985954072e-05}
+{"type": "step", "t": 0.036690048999844294, "step": 0, "phase": "prefill", "latency_s": 0.03652707199989891, "batch_size": 1, "num_tokens": 16}
+{"type": "token", "req": 0, "t": 0.03673137299983864}
+{"type": "step", "t": 0.07309292299987646, "step": 1, "phase": "decode", "latency_s": 0.036292864999950325, "batch_size": 1, "num_tokens": 17}
+{"type": "token", "req": 0, "t": 0.07313686999987112}
+{"type": "step", "t": 0.11242672899993522, "step": 2, "phase": "decode", "latency_s": 0.03922134399999777, "batch_size": 1, "num_tokens": 18}
+{"type": "token", "req": 0, "t": 0.11246381599994493}
+{"type": "step", "t": 0.14823157099999662, "step": 3, "phase": "decode", "latency_s": 0.03570384199997534, "batch_size": 1, "num_tokens": 19}
+{"type": "token", "req": 0, "t": 0.14826812899991637}
+{"type": "step", "t": 0.18425235399990925, "step": 4, "phase": "decode", "latency_s": 0.035920321000048716, "batch_size": 1, "num_tokens": 20}
+{"type": "token", "req": 0, "t": 0.18429923199983023}
+{"type": "step", "t": 0.22411709199991492, "step": 5, "phase": "decode", "latency_s": 0.03974635800000215, "batch_size": 1, "num_tokens": 21}
+{"type": "token", "req": 0, "t": 0.22416051599998355}
+{"type": "step", "t": 0.26008444699982647, "step": 6, "phase": "decode", "latency_s": 0.035854358000051434, "batch_size": 1, "num_tokens": 22}
+{"type": "token", "req": 0, "t": 0.26012642799992136}
+{"type": "step", "t": 0.2971188589999656, "step": 7, "phase": "decode", "latency_s": 0.03692295200016815, "batch_size": 1, "num_tokens": 23}
+{"type": "token", "req": 0, "t": 0.2971679719998974}
+{"type": "step", "t": 0.3346039259999998, "step": 8, "phase": "decode", "latency_s": 0.03735534399993412, "batch_size": 1, "num_tokens": 24}
+{"type": "token", "req": 0, "t": 0.3346404290000464}
+{"type": "step", "t": 0.37067060699996546, "step": 9, "phase": "decode", "latency_s": 0.035967171000038434, "batch_size": 1, "num_tokens": 25}
+{"type": "token", "req": 0, "t": 0.37071904300000824}
+{"type": "step", "t": 0.4102041609999105, "step": 10, "phase": "decode", "latency_s": 0.039405761000125494, "batch_size": 1, "num_tokens": 26}
+{"type": "token", "req": 0, "t": 0.41025091799997426}
+{"type": "step", "t": 0.44666141899983813, "step": 11, "phase": "decode", "latency_s": 0.03633632900005068, "batch_size": 1, "num_tokens": 27}
+{"type": "token", "req": 0, "t": 0.4467152580000402}
+{"type": "step", "t": 0.48313777499993193, "step": 12, "phase": "decode", "latency_s": 0.03633561399988139, "batch_size": 1, "num_tokens": 28}
+{"type": "token", "req": 0, "t": 0.483191209999859}
+{"type": "step", "t": 0.5226628739999342, "step": 13, "phase": "decode", "latency_s": 0.03939289699997062, "batch_size": 1, "num_tokens": 29}
+{"type": "token", "req": 0, "t": 0.5227116510000087}
+{"type": "step", "t": 0.5587465940000129, "step": 14, "phase": "decode", "latency_s": 0.035946401000046535, "batch_size": 1, "num_tokens": 30}
+{"type": "token", "req": 0, "t": 0.5587861779999912}
+{"type": "step", "t": 0.5948941130000094, "step": 15, "phase": "decode", "latency_s": 0.036024224999891885, "batch_size": 1, "num_tokens": 31}
+{"type": "token", "req": 0, "t": 0.5949393319999672}
+{"type": "step", "t": 0.6328815629999553, "step": 16, "phase": "decode", "latency_s": 0.03786759000013262, "batch_size": 1, "num_tokens": 32}
+{"type": "token", "req": 0, "t": 0.6329140410000491}
+{"type": "step", "t": 0.668859848000011, "step": 17, "phase": "decode", "latency_s": 0.035891140000103405, "batch_size": 1, "num_tokens": 33}
+{"type": "token", "req": 0, "t": 0.668891512999835}
+{"type": "step", "t": 0.7087127659999624, "step": 18, "phase": "decode", "latency_s": 0.039768752000099994, "batch_size": 1, "num_tokens": 34}
+{"type": "token", "req": 0, "t": 0.7087443169998551}
+{"type": "step", "t": 0.744813054999895, "step": 19, "phase": "decode", "latency_s": 0.03601566399993317, "batch_size": 1, "num_tokens": 35}
+{"type": "token", "req": 0, "t": 0.7448463399998673}
+{"type": "step", "t": 0.7808451789999253, "step": 20, "phase": "decode", "latency_s": 0.03593022200016094, "batch_size": 1, "num_tokens": 36}
+{"type": "token", "req": 0, "t": 0.7808773819999715}
+{"type": "step", "t": 0.8201217979999456, "step": 21, "phase": "decode", "latency_s": 0.039190766000047006, "batch_size": 1, "num_tokens": 37}
+{"type": "token", "req": 0, "t": 0.8201554199999919}
+{"type": "step", "t": 0.8561360179999156, "step": 22, "phase": "decode", "latency_s": 0.03592584400007581, "batch_size": 1, "num_tokens": 38}
+{"type": "token", "req": 0, "t": 0.8561685849999776}
+{"type": "step", "t": 0.8921959809999862, "step": 23, "phase": "decode", "latency_s": 0.03597162099981688, "batch_size": 1, "num_tokens": 39}
+{"type": "token", "req": 0, "t": 0.8922357169999486}
+{"type": "step", "t": 0.9316000759999952, "step": 24, "phase": "decode", "latency_s": 0.03929524799991668, "batch_size": 1, "num_tokens": 40}
+{"type": "token", "req": 0, "t": 0.9316332349999357}
+{"type": "step", "t": 0.9676683279999452, "step": 25, "phase": "decode", "latency_s": 0.03598003399997651, "batch_size": 1, "num_tokens": 41}
+{"type": "token", "req": 0, "t": 0.9677001519999067}
+{"type": "step", "t": 1.0074970519999624, "step": 26, "phase": "decode", "latency_s": 0.039745022000033714, "batch_size": 1, "num_tokens": 42}
+{"type": "token", "req": 0, "t": 1.007528567999998}
+{"type": "step", "t": 1.0432056329998431, "step": 27, "phase": "decode", "latency_s": 0.03562532499995541, "batch_size": 1, "num_tokens": 43}
+{"type": "token", "req": 0, "t": 1.0432375559998945}
+{"type": "step", "t": 1.0791220769999654, "step": 28, "phase": "decode", "latency_s": 0.03582997200010141, "batch_size": 1, "num_tokens": 44}
+{"type": "token", "req": 0, "t": 1.0791624659998433}
+{"type": "step", "t": 1.1187740410000515, "step": 29, "phase": "decode", "latency_s": 0.03955155900007412, "batch_size": 1, "num_tokens": 45}
+{"type": "token", "req": 0, "t": 1.1188262839998515}
+{"type": "step", "t": 1.1549845160000132, "step": 30, "phase": "decode", "latency_s": 0.03609504199994262, "batch_size": 1, "num_tokens": 46}
+{"type": "token", "req": 0, "t": 1.155026879999923}
+{"type": "step", "t": 1.1912485949999336, "step": 31, "phase": "decode", "latency_s": 0.036155875000076776, "batch_size": 1, "num_tokens": 47}
+{"type": "token", "req": 0, "t": 1.191291346999833}
+{"type": "step", "t": 1.2309475929998825, "step": 32, "phase": "decode", "latency_s": 0.039590425000142204, "batch_size": 1, "num_tokens": 48}
+{"type": "token", "req": 0, "t": 1.2309897719999299}
+{"type": "step", "t": 1.2670851979999043, "step": 33, "phase": "decode", "latency_s": 0.03603016099987144, "batch_size": 1, "num_tokens": 49}
+{"type": "token", "req": 0, "t": 1.26712411099993}
+{"type": "step", "t": 1.3060718770000221, "step": 34, "phase": "decode", "latency_s": 0.03888637000000017, "batch_size": 1, "num_tokens": 50}
+{"type": "token", "req": 0, "t": 1.3061072579998836}
+{"type": "step", "t": 1.3420307179999327, "step": 35, "phase": "decode", "latency_s": 0.03586424800005261, "batch_size": 1, "num_tokens": 51}
+{"type": "token", "req": 0, "t": 1.3420688799999425}
+{"type": "step", "t": 1.3781127820000165, "step": 36, "phase": "decode", "latency_s": 0.03598586900011469, "batch_size": 1, "num_tokens": 52}
+{"type": "token", "req": 0, "t": 1.3781499740000527}
+{"type": "step", "t": 1.4168205060000219, "step": 37, "phase": "decode", "latency_s": 0.03861481399985678, "batch_size": 1, "num_tokens": 53}
+{"type": "token", "req": 0, "t": 1.4168534999998883}
+{"type": "step", "t": 1.4527835859998959, "step": 38, "phase": "decode", "latency_s": 0.03587635600001704, "batch_size": 1, "num_tokens": 54}
+{"type": "token", "req": 0, "t": 1.4528264949999539}
+{"type": "step", "t": 1.4885809049999352, "step": 39, "phase": "decode", "latency_s": 0.035702679999985776, "batch_size": 1, "num_tokens": 55}
+{"type": "token", "req": 0, "t": 1.488612256999886}
+{"type": "step", "t": 1.5274206760000197, "step": 40, "phase": "decode", "latency_s": 0.038755708000053346, "batch_size": 1, "num_tokens": 56}
+{"type": "token", "req": 0, "t": 1.5274567760000082}
+{"type": "step", "t": 1.5633797629998298, "step": 41, "phase": "decode", "latency_s": 0.03585485799999333, "batch_size": 1, "num_tokens": 57}
+{"type": "token", "req": 0, "t": 1.563412266999876}
+{"type": "step", "t": 1.6012927130000207, "step": 42, "phase": "decode", "latency_s": 0.037824368999963554, "batch_size": 1, "num_tokens": 58}
+{"type": "token", "req": 0, "t": 1.6013328609999462}
+{"type": "step", "t": 1.6373029149999638, "step": 43, "phase": "decode", "latency_s": 0.03590492000012091, "batch_size": 1, "num_tokens": 59}
+{"type": "token", "req": 0, "t": 1.6373339960000521}
+{"type": "step", "t": 1.6732459160000417, "step": 44, "phase": "decode", "latency_s": 0.03586021899991465, "batch_size": 1, "num_tokens": 60}
+{"type": "token", "req": 0, "t": 1.6732774109998445}
+{"type": "step", "t": 1.7117533579998963, "step": 45, "phase": "decode", "latency_s": 0.03842422700017778, "batch_size": 1, "num_tokens": 61}
+{"type": "token", "req": 0, "t": 1.7117848420000428}
+{"type": "step", "t": 1.747609915999874, "step": 46, "phase": "decode", "latency_s": 0.03575850800007174, "batch_size": 1, "num_tokens": 62}
+{"type": "token", "req": 0, "t": 1.7476411969998935}
+{"type": "step", "t": 1.7836340080000355, "step": 47, "phase": "decode", "latency_s": 0.03593995000005634, "batch_size": 1, "num_tokens": 63}
+{"type": "token", "req": 0, "t": 1.7836694769998758}
+{"type": "step", "t": 1.8228644129999338, "step": 48, "phase": "decode", "latency_s": 0.03913440299993454, "batch_size": 1, "num_tokens": 64}
+{"type": "token", "req": 0, "t": 1.8229121809999924}
+{"type": "step", "t": 1.859208340999885, "step": 49, "phase": "decode", "latency_s": 0.03622668499997417, "batch_size": 1, "num_tokens": 65}
+{"type": "token", "req": 0, "t": 1.8592492949999269}
+{"type": "step", "t": 1.8959640839998428, "step": 50, "phase": "decode", "latency_s": 0.03664785999990272, "batch_size": 1, "num_tokens": 66}
+{"type": "token", "req": 0, "t": 1.8960115079999014}
+{"type": "step", "t": 1.9340053329999591, "step": 51, "phase": "decode", "latency_s": 0.037917869000011706, "batch_size": 1, "num_tokens": 67}
+{"type": "token", "req": 0, "t": 1.9340381659999366}
+{"type": "step", "t": 1.9700527789998432, "step": 52, "phase": "decode", "latency_s": 0.03595829400001094, "batch_size": 1, "num_tokens": 68}
+{"type": "token", "req": 0, "t": 1.9700872849998632}
+{"type": "step", "t": 2.009478231000003, "step": 53, "phase": "decode", "latency_s": 0.039333966999947734, "batch_size": 1, "num_tokens": 69}
+{"type": "token", "req": 0, "t": 2.0095140040000388}
+{"type": "step", "t": 2.0456921089999014, "step": 54, "phase": "decode", "latency_s": 0.03612069900009374, "batch_size": 1, "num_tokens": 70}
+{"type": "token", "req": 0, "t": 2.04572654399999}
+{"type": "step", "t": 2.0817861569998968, "step": 55, "phase": "decode", "latency_s": 0.03600340699995286, "batch_size": 1, "num_tokens": 71}
+{"type": "token", "req": 0, "t": 2.081829629999902}
+{"type": "step", "t": 2.121400757999936, "step": 56, "phase": "decode", "latency_s": 0.0395136330000696, "batch_size": 1, "num_tokens": 72}
+{"type": "token", "req": 0, "t": 2.1214329770000404}
+{"type": "step", "t": 2.157421552999949, "step": 57, "phase": "decode", "latency_s": 0.03593384900000274, "batch_size": 1, "num_tokens": 73}
+{"type": "token", "req": 0, "t": 2.157455088000006}
+{"type": "step", "t": 2.1938036139999895, "step": 58, "phase": "decode", "latency_s": 0.036273062999953254, "batch_size": 1, "num_tokens": 74}
+{"type": "token", "req": 0, "t": 2.1938485499999842}
+{"type": "step", "t": 2.2327528809998967, "step": 59, "phase": "decode", "latency_s": 0.03883147600004122, "batch_size": 1, "num_tokens": 75}
+{"type": "token", "req": 0, "t": 2.23280240400004}
+{"type": "step", "t": 2.268887812999992, "step": 60, "phase": "decode", "latency_s": 0.036023954000029335, "batch_size": 1, "num_tokens": 76}
+{"type": "token", "req": 0, "t": 2.26892477399997}
+{"type": "step", "t": 2.308937948999983, "step": 61, "phase": "decode", "latency_s": 0.03995361900001626, "batch_size": 1, "num_tokens": 77}
+{"type": "token", "req": 0, "t": 2.30897777999985}
+{"type": "step", "t": 2.3450708909999776, "step": 62, "phase": "decode", "latency_s": 0.036031285000035496, "batch_size": 1, "num_tokens": 78}
+{"type": "token", "req": 0, "t": 2.345120235999957}
+{"type": "step", "t": 2.3812592229999154, "step": 63, "phase": "decode", "latency_s": 0.03607890800003588, "batch_size": 1, "num_tokens": 79}
+{"type": "token", "req": 0, "t": 2.3812992670000313}
+{"type": "finish", "req": 0, "t": 2.381335279000041}
+{"type": "summary", "run": "exp_c_prompt16", "num_requests": 1, "prompt_tokens": 16, "generated_tokens": 64, "wall_time_s": 2.3813017950001267, "output_tokens_per_s": 26.876055833988314, "requests_per_s": 0.4199383724060674, "tokens_processed": 3040, "queue_time_s": {"p50": 3.029899994544394e-05, "p95": 3.029899994544394e-05, "p99": 3.029899994544394e-05, "mean": 3.029899994544394e-05}, "ttft_s": {"p50": 0.036697888999924544, "p95": 0.036697888999924544, "p99": 0.036697888999924544, "mean": 0.036697888999924544}, "itl_s": {"p50": 0.03621253999995133, "p95": 0.039815416900091806, "p99": 0.03993413836004948, "mean": 0.03721536339682845}, "e2e_s": {"p50": 2.3813017950001267, "p95": 2.3813017950001267, "p99": 2.3813017950001267, "mean": 2.3813017950001267}, "phases": {"prefill": {"steps": 1, "time_s": 0.03652707199989891, "tokens": 16, "tokens_per_s": 438.0312771865284}, "decode": {"steps": 63, "time_s": 2.3381221110009847, "tokens": 3024, "tokens_per_s": 1293.3456237259486}}}
