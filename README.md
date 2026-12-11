@@ -59,7 +59,7 @@ Intel laptop CPU, 4 torch threads, Qwen3-0.6B fp32, one full forward pass with n
 - [x] [01 Single request generation (no cache)](lessons/01_single_request/README.md): each token re-processes the whole sequence; 35 → 202 ms/token over 2,000 tokens, 1,005x redundant work
 - [x] [02 Prefill vs decode](lessons/02_prefill_decode/README.md): prefill runs at ~10k tok/s (compute-bound), decode at 4.6 tok/s; a 1-token pass is memory/overhead-bound (GPU idle 65%)
 - [x] [03 KV cache](lessons/03_kv_cache/README.md): store each token's keys/values once; decode flat at ~31 ms/token at any length (7x faster at 2K tokens), costs 112 KB of GPU memory per token
-- [ ] 04 Wasted KV cache
+- [x] [04 Wasted KV cache](lessons/04_kv_waste/README.md): reserving prompt+max_tokens up front wastes 69% (internal); in a shared pool only 21% of reserved memory is used, 36/150 requests blocked by fragmentation
 - [ ] 05 PagedAttention idea
 - [ ] 06 Block & BlockManager
 - [ ] 07 Slot mapping

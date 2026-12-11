@@ -1,0 +1,104 @@
+[
+  {
+    "policy": "reserve_max",
+    "total_time_s": 84.34999999999735,
+    "avg_running": 10.523952095808383,
+    "avg_wait_s": 4.369152489247162,
+    "p95_wait_s": 10.94026532487879,
+    "used_of_reserved_percent": 21.40358505097853,
+    "external_fragmentation_percent": 59.12580208949066,
+    "requests_blocked_by_fragmentation": 36,
+    "worst_snapshot": {
+      "t": 31.100000000000307,
+      "free": 6679,
+      "needed": 2065,
+      "holes": [
+        [
+          1323,
+          1556
+        ],
+        [
+          3928,
+          848
+        ],
+        [
+          5313,
+          478
+        ],
+        [
+          6840,
+          1226
+        ],
+        [
+          9115,
+          1614
+        ],
+        [
+          11261,
+          813
+        ],
+        [
+          13120,
+          1
+        ],
+        [
+          16241,
+          143
+        ]
+      ],
+      "blocks": [
+        [
+          13121,
+          2071
+        ],
+        [
+          15192,
+          1049
+        ],
+        [
+          2879,
+          1049
+        ],
+        [
+          8066,
+          1049
+        ],
+        [
+          12074,
+          1046
+        ],
+        [
+          10729,
+          532
+        ],
+        [
+          5791,
+          1049
+        ],
+        [
+          4776,
+          537
+        ],
+        [
+          0,
+          1045
+        ],
+        [
+          1045,
+          278
+        ]
+      ]
+    }
+  },
+  {
+    "policy": "exact",
+    "total_time_s": 72.04999999999805,
+    "avg_running": 12.341994382022472,
+    "avg_wait_s": 0.027485822580708853,
+    "p95_wait_s": 0.048112490301147656,
+    "used_of_reserved_percent": 52.78035815745825,
+    "external_fragmentation_percent": 0.0,
+    "requests_blocked_by_fragmentation": 0,
+    "worst_snapshot": null
+  }
+]
